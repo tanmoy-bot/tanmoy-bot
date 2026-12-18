@@ -1,16 +1,17 @@
-## Hi there 👋
+<h1 align="center">Tanmoy Kanoo</h1>
 
-<!--
-**tanmoy-bot/tanmoy-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="assets/contributions.svg" alt="contribution graph" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="assets/projects.svg" alt="top projects" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="assets/stats.svg" alt="stats" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/tanmoy-bot"><img src="https://img.shields.io/badge/GITHUB-tanmoy--bot-181717?style=for-the-badge&logo=github"/></a>
+</p>
