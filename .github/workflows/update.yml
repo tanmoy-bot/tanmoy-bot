@@ -23,11 +23,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Generate SVGs
-        run: python scripts/generate.py
+      - name: Generate SVGs (public data only)
+        run: python scripts/run.py
         env:
-          # PROFILE_TOKEN (optional) also counts private contributions; falls back to the built-in token
-          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
           GH_USER: ${{ github.repository_owner }}
       - name: Commit changes
         run: |
