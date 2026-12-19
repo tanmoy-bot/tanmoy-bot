@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="110" viewBox="0 0 860 110">
+<defs>
+<linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#22c55e"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+<clipPath id="clip"><rect width="860" height="110" rx="14"/></clipPath>
+</defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.w1{animation:wv 7s linear infinite}
+.w2{animation:wv 11s linear infinite reverse}
+.w3{animation:wv 15s linear infinite}
+@keyframes wv{to{transform:translateX(-430px)}}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="860" height="110" fill="#0d1117"/>
+<g class="w3" opacity=".25"><path d="M0 60Q107.5 30 215 60T430 60T645 60T860 60T1075 60T1290 60V110H0Z" fill="url(#wg)"/></g>
+<g class="w2" opacity=".4"><path d="M0 70Q107.5 45 215 70T430 70T645 70T860 70T1075 70T1290 70V110H0Z" fill="url(#wg)"/></g>
+<g class="w1" opacity=".8"><path d="M0 82Q107.5 62 215 82T430 82T645 82T860 82T1075 82T1290 82V110H0Z" fill="url(#wg)"/></g>
+<text x="430" y="40" text-anchor="middle" font-size="14" fill="#9ca3af">grown in the Barak Valley, built for the field<tspan class="cur" fill="#22c55e"> ▍</tspan></text>
+</g>
+<rect x=".5" y=".5" width="859" height="109" rx="14" fill="none" stroke="#1f2937"/>
+</svg>

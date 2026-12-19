@@ -1,41 +1,27 @@
-# Tanmoy Kanoo
+<p align="center">
+  <img src="assets/hero.svg" alt="Tanmoy Kanoo — agri-tech builder" />
+</p>
 
-**Agricultural technology · Embedded systems · Computer vision**
+<p align="center">
+  <a href="https://tanmoykanoo.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-tanmoykanoo.netlify.app-22c55e?style=for-the-badge&logo=netlify&logoColor=white"/></a>
+  <a href="https://github.com/tanmoy-bot"><img src="https://img.shields.io/badge/GITHUB-tanmoy--bot-181717?style=for-the-badge&logo=github"/></a>
+  <img src="https://img.shields.io/badge/LAB-EcoSterile-22d3ee?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/NCSC-Competitor-c084fc?style=for-the-badge"/>
+</p>
 
-Student and builder from Assam's Barak Valley. I design low-cost hardware and software for farmers — autonomous rovers, sensor networks and machine-learning tools — under the EcoSterile Agricultural Intelligence Lab.
+<h3 align="center">Rovers · Sensors · Computer Vision · Farming that thinks</h3>
 
-[Portfolio](https://tanmoykanoo.netlify.app) · [Kaggle](https://www.kaggle.com/tanmoykanoo) · [GitHub](https://github.com/tanmoy-bot)
+<p align="center">
+  <a href="https://tanmoykanoo.netlify.app"><img src="assets/rover.svg" alt="AWIR rover detecting and intercepting weeds — tanmoykanoo.netlify.app" /></a>
+</p>
 
----
+<p align="center">
+  <a href="https://tanmoykanoo.netlify.app"><img src="assets/achievements.svg" alt="AIR 994 Technothlon (IIT Guwahati); AI Vidyasetu 1.0 bronze medal (IIT Delhi)" /></a>
+</p>
 
-## Recognition
-
-| Result | Event |
-| --- | --- |
-| **AIR 994** | Technothlon, organised by IIT Guwahati |
-| **Bronze medal** | AI Vidyasetu 1.0 hackathon, organised by IIT Delhi |
-| **Participant** | National Children's Science Congress (NCSC) |
-
-## Selected work
-
-| Project | Description |
-| --- | --- |
-| **EcoSterile** | Agricultural intelligence platform: field hardware, dashboards, ML models and an assistant chatbot |
-| **AWIR** | Autonomous weed interception rover with on-board weed and crop detection |
-| **Grain Guard** | Stored-grain pest detection using WiFi CSI and acoustic sensing |
-| **Assam Flood Mapper** | Sentinel-1 radar flood check for a selected field, built around Barak Valley flood data |
-| **HYDRA-7 Water Analyzer** | ML classification of borewell, well and pond water sources from images |
-| **FloodConnect Offline** | Offline flood SOS reporting over an ESP32–LoRa relay, with a responder dashboard |
-| **DevBridge MCP** | Open-source MCP server for safe file editing and command execution from a chosen folder |
-
-## Technical skills
-
-- **Languages:** Python, JavaScript, C/C++ (Arduino)
-- **Hardware:** Arduino UNO R4 / UNO Q, ESP32, LoRa, Raspberry Pi, LiDAR, motor drivers and sensor integration
-- **ML and vision:** Computer vision, image classification, segmentation (U-Net), NDVI and satellite imagery
-- **Web and cloud:** Netlify, Supabase, GitHub Actions, REST APIs
-
-## GitHub activity
+<p align="center">
+  <img src="assets/skills.svg" alt="tech stack" />
+</p>
 
 <p align="center">
   <img src="assets/contributions.svg" alt="contribution graph" />
@@ -47,4 +33,8 @@ Student and builder from Assam's Barak Valley. I design low-cost hardware and so
 
 <p align="center">
   <img src="assets/stats.svg" alt="stats" />
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="grown in the Barak Valley" />
 </p>
