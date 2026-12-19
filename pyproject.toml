@@ -1,0 +1,11 @@
+[tool.ruff]
+line-length = 160
+target-version = "py312"
+
+[tool.ruff.lint]
+# pyflakes only: catches real bugs (unused imports, undefined names) without
+# restyling the compact one-liner style used in the generators.
+select = ["F"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
