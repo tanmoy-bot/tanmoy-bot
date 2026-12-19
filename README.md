@@ -20,6 +20,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/showcase.svg" alt="project showcase: EcoSterile Rover, UNO Q Sensor Hub, R4 WiFi Rover, Wi-Pest, VoteBridge, Crop Recommender" />
+</p>
+
+<p align="center">
   <img src="assets/skills.svg" alt="tech stack" />
 </p>
 
@@ -29,6 +33,10 @@
 
 <p align="center">
   <img src="assets/projects.svg" alt="top projects" />
+</p>
+
+<p align="center">
+  <img src="assets/activity.svg" alt="recent pushes" />
 </p>
 
 <p align="center">
