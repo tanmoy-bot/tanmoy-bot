@@ -1,4 +1,23 @@
-<h1 align="center">Tanmoy Kanoo</h1>
+<p align="center">
+  <img src="assets/hero.svg" alt="Tanmoy Kanoo — agri-tech builder" />
+</p>
+
+<p align="center">
+  <a href="https://tanmoykanoo.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-tanmoykanoo.netlify.app-22c55e?style=for-the-badge&logo=netlify&logoColor=white"/></a>
+  <a href="https://github.com/tanmoy-bot"><img src="https://img.shields.io/badge/GITHUB-tanmoy--bot-181717?style=for-the-badge&logo=github"/></a>
+  <img src="https://img.shields.io/badge/LAB-EcoSterile-22d3ee?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/NCSC-Competitor-c084fc?style=for-the-badge"/>
+</p>
+
+<h3 align="center">Rovers · Sensors · Computer Vision · Farming that thinks</h3>
+
+<p align="center">
+  <img src="assets/rover.svg" alt="Rover detecting and intercepting weeds" />
+</p>
+
+<p align="center">
+  <img src="assets/skills.svg" alt="tech stack" />
+</p>
 
 <p align="center">
   <img src="assets/contributions.svg" alt="contribution graph" />
@@ -13,5 +32,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tanmoy-bot"><img src="https://img.shields.io/badge/GITHUB-tanmoy--bot-181717?style=for-the-badge&logo=github"/></a>
+  <img src="assets/footer.svg" alt="grown in the Barak Valley" />
 </p>

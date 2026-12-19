@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280">
+<defs>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+<stop offset="0" stop-color="#22c55e"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#c084fc"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="5s" repeatCount="indefinite"/>
+</linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1f2937" stroke-width="1"/></pattern>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#22d3ee" stop-opacity=".22"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#c084fc" stop-opacity=".2"/><stop offset="1" stop-color="#c084fc" stop-opacity="0"/></radialGradient>
+<clipPath id="clip"><rect width="860" height="280" rx="14"/></clipPath>
+</defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.grid{animation:pan 3s linear infinite}
+@keyframes pan{to{transform:translateX(32px)}}
+.o1{animation:drift1 9s ease-in-out infinite alternate}
+.o2{animation:drift2 11s ease-in-out infinite alternate}
+@keyframes drift1{to{transform:translate(160px,30px)}}
+@keyframes drift2{to{transform:translate(-140px,-30px)}}
+.pt{opacity:0;animation:rise var(--d,7s) linear infinite;animation-delay:var(--l,0s)}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.85}100%{transform:translateY(-290px);opacity:0}}
+.gl1{opacity:0;animation:glitch 4s steps(1) infinite}
+.gl2{opacity:0;animation:glitch2 4s steps(1) infinite}
+@keyframes glitch{0%,88%{opacity:0;transform:translate(0)}89%{opacity:.8;transform:translate(-4px,1px)}91%{opacity:.8;transform:translate(3px,-2px)}93%,100%{opacity:0;transform:translate(0)}}
+@keyframes glitch2{0%,89%{opacity:0;transform:translate(0)}90%{opacity:.8;transform:translate(4px,-1px)}92%{opacity:.8;transform:translate(-3px,2px)}94%,100%{opacity:0;transform:translate(0)}}
+.role{opacity:0;animation:role 12s infinite}
+@keyframes role{0%{opacity:0;transform:translateY(10px)}4%{opacity:1;transform:translateY(0)}22%{opacity:1;transform:translateY(0)}26%{opacity:0;transform:translateY(-10px)}100%{opacity:0}}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.type{clip-path:inset(0 100% 0 0);animation:type 1.2s steps(9,end) .4s forwards}
+@keyframes type{to{clip-path:inset(0 0 0 0)}}
+.blip{animation:blip 4s ease-in-out infinite}
+@keyframes blip{0%,100%{opacity:.1}50%{opacity:1}}
+.ecg{stroke-dasharray:140 860;animation:ecg 3.2s linear infinite}
+@keyframes ecg{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="860" height="280" fill="#0d1117"/>
+<g class="grid"><rect x="-32" y="0" width="924" height="280" fill="url(#grid)"/></g>
+<g class="o1"><circle cx="120" cy="90" r="200" fill="url(#glow)"/></g>
+<g class="o2"><circle cx="620" cy="200" r="200" fill="url(#glow2)"/></g>
+
+<!-- rising particles -->
+<g fill="#22c55e">
+<circle class="pt" cx="60" cy="285" r="2" style="--d:7s;--l:0s"/>
+<circle class="pt" cx="140" cy="285" r="1.5" style="--d:9s;--l:1.5s"/>
+<circle class="pt" cx="220" cy="285" r="2.5" style="--d:6s;--l:3s"/>
+<circle class="pt" cx="310" cy="285" r="1.5" style="--d:8s;--l:.7s"/>
+<circle class="pt" cx="390" cy="285" r="2" style="--d:10s;--l:2.2s"/>
+<circle class="pt" cx="470" cy="285" r="2" style="--d:7s;--l:4s"/>
+</g>
+<g fill="#22d3ee">
+<circle class="pt" cx="100" cy="285" r="1.5" style="--d:8s;--l:2s"/>
+<circle class="pt" cx="270" cy="285" r="2" style="--d:9s;--l:5s"/>
+<circle class="pt" cx="430" cy="285" r="2.5" style="--d:6.5s;--l:1s"/>
+<circle class="pt" cx="560" cy="285" r="1.5" style="--d:7.5s;--l:3.5s"/>
+<circle class="pt" cx="810" cy="285" r="2" style="--d:8.5s;--l:2.7s"/>
+</g>
+<g fill="#c084fc">
+<circle class="pt" cx="180" cy="285" r="2" style="--d:9s;--l:.3s"/>
+<circle class="pt" cx="350" cy="285" r="1.5" style="--d:7s;--l:4.5s"/>
+<circle class="pt" cx="520" cy="285" r="2" style="--d:10s;--l:1.2s"/>
+<circle class="pt" cx="780" cy="285" r="1.5" style="--d:6s;--l:3.8s"/>
+</g>
+
+<!-- radar -->
+<g fill="none" stroke="#1f3a2a" stroke-width="1">
+<circle cx="730" cy="140" r="40"/><circle cx="730" cy="140" r="75"/><circle cx="730" cy="140" r="110"/>
+<path d="M620 140H840M730 30V250"/>
+</g>
+<g>
+<path d="M730 140L730 30A110 110 0 0 1 793.1 49.9Z" fill="#22c55e" opacity=".18"/>
+<line x1="730" y1="140" x2="730" y2="30" stroke="#22c55e" stroke-width="2"/>
+<animateTransform attributeName="transform" type="rotate" from="0 730 140" to="360 730 140" dur="5s" repeatCount="indefinite"/>
+</g>
+<circle class="blip" cx="770" cy="100" r="4" fill="#22d3ee" style="animation-delay:.4s"/>
+<circle class="blip" cx="690" cy="170" r="4" fill="#c084fc" style="animation-delay:1.7s"/>
+<circle class="blip" cx="745" cy="195" r="4" fill="#22c55e" style="animation-delay:3s"/>
+<circle class="blip" cx="715" cy="85" r="3" fill="#fbbf24" style="animation-delay:2.4s"/>
+
+<!-- text -->
+<text x="40" y="58" font-size="14" fill="#22c55e"><tspan>$ </tspan><tspan class="type">whoami</tspan><tspan class="cur" fill="#22c55e"> ▍</tspan></text>
+<text class="gl1" x="40" y="128" font-size="54" font-weight="700" fill="#22d3ee">Tanmoy Kanoo</text>
+<text class="gl2" x="40" y="128" font-size="54" font-weight="700" fill="#f472b6">Tanmoy Kanoo</text>
+<text x="40" y="128" font-size="54" font-weight="700" fill="url(#tg)">Tanmoy Kanoo</text>
+<text x="42" y="156" font-size="14" fill="#9ca3af">EcoSterile Agricultural Intelligence Lab</text>
+
+<g font-size="18" font-weight="700">
+<text class="role" x="42" y="198" fill="#22c55e" style="animation-delay:0s">&gt; building agri-tech that farmers can use</text>
+<text class="role" x="42" y="198" fill="#22d3ee" style="animation-delay:3s">&gt; rovers, sensors &amp; computer vision</text>
+<text class="role" x="42" y="198" fill="#c084fc" style="animation-delay:6s">&gt; from Assam's Barak Valley, for the field</text>
+<text class="role" x="42" y="198" fill="#fbbf24" style="animation-delay:9s">&gt; NCSC competitor &amp; hardware maker</text>
+</g>
+
+<!-- ecg pulse -->
+<path d="M0 250H180L195 250 205 228 218 268 230 240 240 250H430L445 250 455 230 468 266 480 244 490 250H860" fill="none" stroke="#1f2937" stroke-width="2"/>
+<path class="ecg" pathLength="1000" d="M0 250H180L195 250 205 228 218 268 230 240 240 250H430L445 250 455 230 468 266 480 244 490 250H860" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<rect x=".5" y=".5" width="859" height="279" rx="14" fill="none" stroke="#1f2937"/>
+</svg>
