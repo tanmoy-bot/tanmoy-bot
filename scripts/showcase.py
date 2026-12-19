@@ -1,6 +1,5 @@
 """Generates assets/showcase.svg (static project grid) and assets/activity.svg (live recent pushes)."""
 import os, json, html, datetime as dt, urllib.request
-import generate
 from generate import window, prompt, BORDER
 
 USER = os.environ.get("GH_USER") or os.environ.get("GITHUB_REPOSITORY_OWNER") or "tanmoy-bot"
