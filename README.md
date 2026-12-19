@@ -12,7 +12,11 @@
 <h3 align="center">Rovers · Sensors · Computer Vision · Farming that thinks</h3>
 
 <p align="center">
-  <img src="assets/rover.svg" alt="Rover detecting and intercepting weeds" />
+  <a href="https://tanmoykanoo.netlify.app"><img src="assets/rover.svg" alt="AWIR rover detecting and intercepting weeds — tanmoykanoo.netlify.app" /></a>
+</p>
+
+<p align="center">
+  <a href="https://tanmoykanoo.netlify.app"><img src="assets/achievements.svg" alt="AIR 994 Technothlon (IIT Guwahati); AI Vidyasetu 1.0 bronze medal (IIT Delhi)" /></a>
 </p>
 
 <p align="center">
