@@ -1,123 +1,264 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280">
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='420' viewBox='0 0 860 420'>
+<title>tanmoy-bot autonomous weed interception rover</title>
 <defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b14"/><stop offset="1" stop-color="#10192b"/></linearGradient>
-<linearGradient id="cta" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#4ade80"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/><animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="4s" repeatCount="indefinite"/></linearGradient>
-<clipPath id="clip"><rect width="860" height="280" rx="14"/></clipPath>
-<clipPath id="pill"><rect x="540" y="11" width="306" height="28" rx="14"/></clipPath>
-<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<g id="weed"><path d="M0 0C-14 -4 -18 -16 -12 -24C-4 -20 0 -10 0 0ZM0 0C14 -4 18 -16 12 -24C4 -20 0 -10 0 0ZM0 0C-4 -12 -3 -22 0 -30C3 -22 4 -12 0 0Z" fill="#ef4444" stroke="#fca5a5" stroke-width=".8"/></g>
-<path id="hills" d="M0 150Q80 92 170 130T340 118T520 126T700 98T860 150V178H0Z"/>
+<linearGradient id='sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#050913'/><stop offset='.55' stop-color='#0d1730'/><stop offset='1' stop-color='#1c2f4f'/></linearGradient>
+<linearGradient id='cta' x1='0' y1='0' x2='1' y2='0' spreadMethod='reflect'><stop offset='0' stop-color='#4ade80'/><stop offset='.5' stop-color='#22d3ee'/><stop offset='1' stop-color='#a78bfa'/><animateTransform attributeName='gradientTransform' type='translate' from='-1 0' to='1 0' dur='4s' repeatCount='indefinite'/></linearGradient>
+<linearGradient id='acc' x1='0' y1='0' x2='1' y2='0' spreadMethod='reflect'><stop offset='0' stop-color='#4ade80'/><stop offset='.5' stop-color='#22d3ee'/><stop offset='1' stop-color='#a78bfa'/><animateTransform attributeName='gradientTransform' type='translate' from='-1 0' to='1 0' dur='3s' repeatCount='indefinite'/></linearGradient>
+<radialGradient id='moonGlow'><stop offset='0' stop-color='#fde68a' stop-opacity='.32'/><stop offset='1' stop-color='#fde68a' stop-opacity='0'/></radialGradient>
+<linearGradient id='aur' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#34d399' stop-opacity='0'/><stop offset='.5' stop-color='#22d3ee' stop-opacity='.5'/><stop offset='1' stop-color='#a78bfa' stop-opacity='0'/></linearGradient>
+<linearGradient id='steel' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#3b4a63'/><stop offset='.45' stop-color='#1e293b'/><stop offset='1' stop-color='#0f172a'/></linearGradient>
+<linearGradient id='solar' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#1e3a8a'/><stop offset='1' stop-color='#0b1b4d'/></linearGradient>
+<linearGradient id='soil' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#14301f'/><stop offset='1' stop-color='#050907'/></linearGradient>
+<linearGradient id='cone' gradientUnits='userSpaceOnUse' x1='163' y1='-124' x2='300' y2='0'><stop offset='0' stop-color='#22d3ee' stop-opacity='.38'/><stop offset='1' stop-color='#22d3ee' stop-opacity='.05'/></linearGradient>
+<linearGradient id='beamL' gradientUnits='userSpaceOnUse' x1='160' y1='-66' x2='330' y2='-10'><stop offset='0' stop-color='#fef3c7' stop-opacity='.3'/><stop offset='1' stop-color='#fef3c7' stop-opacity='0'/></linearGradient>
+<radialGradient id='vig' cx='.5' cy='.5' r='.75'><stop offset='.62' stop-color='#000' stop-opacity='0'/><stop offset='1' stop-color='#000' stop-opacity='.55'/></radialGradient>
+<clipPath id='clip'><rect width='860' height='420' rx='14'/></clipPath>
+<clipPath id='pill'><rect x='540' y='11' width='306' height='28' rx='14'/></clipPath>
+<clipPath id='sol'><polygon points='28,-94 124,-94 132,-106 36,-106'/></clipPath>
+<filter id='glow' x='-30%' y='-60%' width='160%' height='220%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter>
+
+<pattern id='tea' width='36' height='26' patternUnits='userSpaceOnUse'><path d='M-2 26C0 12 8 5 18 5C28 5 36 12 38 26Z' fill='#14532d'/><path d='M3 24C6 14 11 9 18 9C25 9 30 14 33 24Z' fill='#166534'/><path d='M-2 26C0 12 8 5 18 5C28 5 36 12 38 26' fill='none' stroke='#22c55e' stroke-width='1' opacity='.55'/><circle cx='12' cy='13' r='1' fill='#4ade80' opacity='.7'/><circle cx='23' cy='11' r='1' fill='#4ade80' opacity='.7'/><circle cx='18' cy='17' r='.9' fill='#86efac' opacity='.6'/></pattern>
+<pattern id='sA' width='80' height='28' patternUnits='userSpaceOnUse'><ellipse cx='14' cy='10' rx='5' ry='2.2' fill='#0c1a12'/><ellipse cx='52' cy='18' rx='6' ry='2.4' fill='#0c1a12'/><ellipse cx='68' cy='6' rx='3' ry='1.4' fill='#1d3326'/><path d='M30 20L27 12M30 20L30 11M30 20L33 12' stroke='#2f7a44' stroke-width='1.2' stroke-linecap='round' fill='none'/><circle cx='40' cy='8' r='1.3' fill='#2a3b30'/></pattern>
+<pattern id='sB' width='70' height='36' patternUnits='userSpaceOnUse'><ellipse cx='12' cy='12' rx='7' ry='3' fill='#091510'/><ellipse cx='46' cy='26' rx='8' ry='3' fill='#091510'/><ellipse cx='60' cy='9' rx='4' ry='1.8' fill='#18291f'/><path d='M28 28L24 17M28 28L28 15M28 28L32 17' stroke='#2a6b3d' stroke-width='1.5' stroke-linecap='round' fill='none'/><circle cx='36' cy='10' r='1.8' fill='#25352b'/></pattern>
+<pattern id='sC' width='140' height='38' patternUnits='userSpaceOnUse'><ellipse cx='20' cy='12' rx='10' ry='4' fill='#060d09'/><ellipse cx='88' cy='26' rx='12' ry='4.5' fill='#060d09'/><ellipse cx='122' cy='10' rx='6' ry='2.4' fill='#122018'/><path d='M60 30L54 16M60 30L60 14M60 30L66 16' stroke='#245c34' stroke-width='1.8' stroke-linecap='round' fill='none'/><circle cx='44' cy='9' r='2.4' fill='#1e2b23'/><circle cx='104' cy='15' r='1.8' fill='#1e2b23'/></pattern>
+
+<g id='wheel'><circle r='15' fill='#0b1220' stroke='#1e293b' stroke-width='2'/><circle r='13' fill='none' stroke='#475569' stroke-width='3' stroke-dasharray='4 4.17'/><circle r='8.5' fill='#172033' stroke='#64748b'/><path d='M0 0L0 -8M0 0L7.6 -2.5M0 0L4.7 6.5M0 0L-4.7 6.5M0 0L-7.6 -2.5' stroke='#94a3b8' stroke-width='1.6' stroke-linecap='round'/><circle r='3' fill='#22d3ee'/><circle cx='0' cy='-5.5' r='.8' fill='#cbd5e1'/><circle cx='5.2' cy='-1.7' r='.8' fill='#cbd5e1'/><circle cx='3.2' cy='4.5' r='.8' fill='#cbd5e1'/><circle cx='-3.2' cy='4.5' r='.8' fill='#cbd5e1'/><circle cx='-5.2' cy='-1.7' r='.8' fill='#cbd5e1'/></g>
+<g id='plant' stroke='#3f6212' stroke-width='.8' stroke-linejoin='round'><path d='M0 0V-16' stroke='#4d7c0f' stroke-width='2.2' fill='none'/><path d='M0 -4C8 -3 16 -6 21 -13C12 -15 4 -12 0 -4Z'/><path d='M0 -4C-8 -3 -16 -6 -21 -13C-12 -15 -4 -12 0 -4Z'/><path d='M0 -11C7 -12 13 -17 15 -25C8 -24 2 -19 0 -11Z'/><path d='M0 -11C-7 -12 -13 -17 -15 -25C-8 -24 -2 -19 0 -11Z'/><path d='M0 -16C-4 -23 -3 -31 0 -38C3 -31 4 -23 0 -16Z'/><path d='M0 -4L16 -11M0 -4L-16 -11M0 -11L11 -21M0 -11L-11 -21M0 -16V-33' fill='none' stroke='#365314' stroke-width='.7' opacity='.7'/></g>
+<g id='boxc'><path d='M-25 -36V-45H-16M16 -45H25V-36M25 -3V6H16M-16 6H-25V-3' fill='none' stroke='#22d3ee' stroke-width='2'/><path d='M-6 -20H6M0 -26V-14' stroke='#22d3ee' stroke-width='1.2' opacity='.8'/></g>
+<g id='boxr'><path d='M-25 -36V-45H-16M16 -45H25V-36M25 -3V6H16M-16 6H-25V-3' fill='none' stroke='#fb7185' stroke-width='2.4'/><path d='M-8 -20H8M0 -28V-12' stroke='#fb7185' stroke-width='1.4'/></g>
+<g id='rays'><circle r='11' fill='#fb7185' opacity='.35'/><circle r='5' fill='#fff' opacity='.95'/><path d='M0 -7V-15M0 7V15M-7 0H-15M7 0H15M5 -5L11 -11M-5 -5L-11 -11M5 5L11 11M-5 5L-11 11' stroke='#fde68a' stroke-width='2' stroke-linecap='round'/></g>
+<g id='cl'><ellipse cx='0' cy='0' rx='54' ry='8'/><ellipse cx='-22' cy='-6' rx='28' ry='7'/><ellipse cx='20' cy='-8' rx='24' ry='6'/></g>
+<g id='clouds' fill='#9db4e0' opacity='.08'><use href='#cl' x='120' y='150'/><use href='#cl' x='430' y='122'/><use href='#cl' x='720' y='168'/></g>
+<path id='m1' d='M0 232L60 192L120 216L200 160L290 206L360 176L450 222L540 170L620 212L720 166L800 206L860 232V332H0Z'/>
+<path id='m1r' d='M0 232L60 192L120 216L200 160L290 206L360 176L450 222L540 170L620 212L720 166L800 206L860 232' fill='none'/>
+<path id='m2' d='M0 252Q90 208 190 240T380 234T570 242T760 228T860 252V332H0Z'/>
+<path id='m3' d='M0 272Q110 250 220 268T440 264T660 270T860 272V332H0Z'/>
+<path id='m3r' d='M0 282Q110 262 220 278T440 274T660 280T860 282M0 294Q110 274 220 290T440 286T660 292T860 294' fill='none'/>
+
+<g id='ic-bat'><rect x='.7' y='3' width='9' height='6' rx='1.2' fill='none'/><path d='M10.8 5v2' fill='none'/><rect x='2' y='4.3' width='5.2' height='3.4' stroke='none'/></g>
+<g id='ic-wifi'><path d='M1 4.5A7 7 0 0 1 11 4.5M3 6.7A4 4 0 0 1 9 6.7M6 9.2h.01' stroke-width='1.6'/></g>
+<g id='ic-pin'><path d='M6 11C6 11 10 7.5 10 4.8A4 4 0 0 0 2 4.8C2 7.5 6 11 6 11Z'/><circle cx='6' cy='4.8' r='1.4'/></g>
+<g id='ic-speed'><path d='M1.5 9.5A5.5 5.5 0 1 1 10.5 9.5M6 6.5L8.2 4'/></g>
+<g id='ic-leaf'><path d='M2 10C2 5 5 2 10 2C10 7 7 10 2 10ZM2 10L7 5'/></g>
+<g id='ic-target'><circle cx='6' cy='6' r='4.5'/><circle cx='6' cy='6' r='1.4'/><path d='M6 .5v2M6 9.5v2M.5 6h2M9.5 6h2'/></g>
 </defs>
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
-.st{animation:tw 3s ease-in-out infinite}
-@keyframes tw{50%{opacity:.15}}
-.hl{animation:pan 46s linear infinite}
-@keyframes pan{to{transform:translateX(-860px)}}
-.rv{animation:drive 14s linear infinite}
-@keyframes drive{from{transform:translateX(-130px)}to{transform:translateX(900px)}}
-.w{transform-box:fill-box;transform-origin:center;animation:spin .8s linear infinite}
+.st{animation:tw 3.4s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes tw{0%,100%{opacity:.9}50%{opacity:.2}}
+.sl{animation:slide linear infinite}
+@keyframes slide{to{transform:translateX(-860px)}}
+.au1{animation:au1 14s ease-in-out infinite alternate}
+@keyframes au1{from{transform:translateX(-60px);opacity:.14}to{transform:translateX(60px);opacity:.3}}
+.au2{animation:au2 18s ease-in-out infinite alternate}
+@keyframes au2{from{transform:translateX(70px);opacity:.25}to{transform:translateX(-50px);opacity:.1}}
+.s36{animation:s36 .643s linear infinite}
+@keyframes s36{to{transform:translateX(-36px)}}
+.s80{animation:s80 1s linear infinite}
+@keyframes s80{to{transform:translateX(-80px)}}
+.s70{animation:s70 .667s linear infinite}
+@keyframes s70{to{transform:translateX(-70px)}}
+.s140{animation:s140 1s linear infinite}
+@keyframes s140{to{transform:translateX(-140px)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 1.178s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.beam{animation:beam .6s ease-in-out infinite alternate}
-@keyframes beam{from{opacity:.12}to{opacity:.4}}
-.bob{animation:bob .35s ease-in-out infinite alternate}
-@keyframes bob{to{transform:translateY(-1.5px)}}
-.ant{animation:ant 1s steps(1) infinite}
-@keyframes ant{50%{fill:#1f2937}}
-.dr{animation:fly 10s linear infinite}
-@keyframes fly{from{transform:translateX(-70px)}to{transform:translateX(930px)}}
-.db{animation:dbob 1.2s ease-in-out infinite alternate}
-@keyframes dbob{to{transform:translateY(7px)}}
-.rot{transform-box:fill-box;transform-origin:center;animation:rot .12s linear infinite alternate}
-@keyframes rot{from{transform:scaleX(.25)}to{transform:scaleX(1)}}
+.bob{animation:bob 1.2s ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-1.4px)}}
+.gim{animation:gim 3s ease-in-out infinite alternate}
+@keyframes gim{from{transform:rotate(-5deg)}to{transform:rotate(6deg)}}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 1.8s ease-out infinite;animation-delay:var(--d,0s)}
+@keyframes ping{0%{opacity:.8;transform:scale(.6)}100%{opacity:0;transform:scale(2.1)}}
+.scan{animation:scan 1.8s ease-in-out infinite}
+@keyframes scan{0%{opacity:0;transform:scale(.3)}15%{opacity:1}85%{opacity:1}100%{opacity:0;transform:scale(1)}}
+.lid{animation:lid .45s ease-in-out infinite alternate}
+@keyframes lid{from{transform:translateX(-8px)}to{transform:translateX(8px)}}
+.probe{animation:probe 2.4s ease-in-out infinite alternate}
+@keyframes probe{from{transform:translateY(0)}to{transform:translateY(8px)}}
+.hb{animation:hb 2s ease-in-out infinite alternate}
+@keyframes hb{from{opacity:.65}to{opacity:1}}
+.led{animation:led 1.6s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes led{0%,100%{opacity:.25}50%{opacity:1}}
+.arc{animation:arc 1.8s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes arc{0%,100%{opacity:.12}40%{opacity:1}}
+.blink{animation:blink 1.2s steps(1) infinite}
+@keyframes blink{50%{opacity:.15}}
+.glint{animation:glint 3.4s ease-in-out infinite}
+@keyframes glint{0%{transform:translateX(-10px) skewX(-20deg)}70%,100%{transform:translateX(130px) skewX(-20deg)}}
 .shine{animation:shine 3s ease-in-out infinite}
-@keyframes shine{0%{transform:translateX(-80px)}60%,100%{transform:translateX(400px)}}
+@keyframes shine{0%{transform:translateX(-80px) skewX(-20deg)}60%,100%{transform:translateX(400px) skewX(-20deg)}}
 .pp{animation:pp 2.4s ease-in-out infinite}
-@keyframes pp{50%{opacity:.7}}
-.prog{transform-box:fill-box;transform-origin:left;animation:prog 14s linear infinite}
+@keyframes pp{50%{opacity:.65}}
+.prog{transform-box:fill-box;transform-origin:left;animation:prog 16s linear infinite}
 @keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.c0{animation:c0 14s linear infinite}
-@keyframes c0{0%,29%{opacity:1}30%,98%{opacity:0}99%,100%{opacity:1}}
-.c1{opacity:0;animation:c1 14s linear infinite}
-@keyframes c1{0%,29%{opacity:0}30%,52%{opacity:1}53%,100%{opacity:0}}
-.c2{opacity:0;animation:c2 14s linear infinite}
-@keyframes c2{0%,52%{opacity:0}53%,73%{opacity:1}74%,100%{opacity:0}}
-.c3{opacity:0;animation:c3 14s linear infinite}
-@keyframes c3{0%,73%{opacity:0}74%,98%{opacity:1}99%,100%{opacity:0}}
-.bA{opacity:0;animation:bA 14s linear infinite}
-@keyframes bA{0%,24%{opacity:0}25%,97%{opacity:1}98%,100%{opacity:0}}
-.wA{animation:wA 14s linear infinite}
-@keyframes wA{0%,29%{opacity:1}30%,96%{opacity:0}99%,100%{opacity:1}}
-.bB{opacity:0;animation:bB 14s linear infinite}
-@keyframes bB{0%,47%{opacity:0}48%,97%{opacity:1}98%,100%{opacity:0}}
-.wB{animation:wB 14s linear infinite}
-@keyframes wB{0%,52%{opacity:1}53%,96%{opacity:0}99%,100%{opacity:1}}
-.bC{opacity:0;animation:bC 14s linear infinite}
-@keyframes bC{0%,68%{opacity:0}69%,97%{opacity:1}98%,100%{opacity:0}}
-.wC{animation:wC 14s linear infinite}
-@keyframes wC{0%,73%{opacity:1}74%,96%{opacity:0}99%,100%{opacity:1}}
+.blip{animation:blip 3s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes blip{0%,100%{opacity:.15}50%{opacity:1}}
+.cn{transform-box:fill-box;transform-origin:0% 60%}
+.c0{animation:c0 16s linear infinite}
+@keyframes c0{0%,21%{opacity:1}21.1%,100%{opacity:0}}
+.c1{opacity:0;animation:c1 16s linear infinite}
+@keyframes c1{0%,21%{opacity:0;transform:scale(1.5)}21.1%{opacity:1;transform:scale(1.25)}23.5%,46%{opacity:1;transform:scale(1)}46.1%,100%{opacity:0}}
+.c2{opacity:0;animation:c2 16s linear infinite}
+@keyframes c2{0%,46%{opacity:0;transform:scale(1.5)}46.1%{opacity:1;transform:scale(1.25)}48.5%,71%{opacity:1;transform:scale(1)}71.1%,100%{opacity:0}}
+.c3{opacity:0;animation:c3 16s linear infinite}
+@keyframes c3{0%,71%{opacity:0;transform:scale(1.5)}71.1%{opacity:1;transform:scale(1.25)}73.5%,92.9%{opacity:1;transform:scale(1)}93%,100%{opacity:0}}
+.c4{opacity:0;animation:c4 16s linear infinite}
+@keyframes c4{0%,92.9%{opacity:0;transform:scale(1.5)}93%{opacity:1;transform:scale(1.25)}95.5%,99.9%{opacity:1;transform:scale(1)}100%{opacity:0}}
+.laser{opacity:0;animation:laser 16s linear infinite}
+@keyframes laser{0%,15.61%{opacity:0;transform:rotate(-66.8deg) scaleY(.952)}15.62%{opacity:1;transform:rotate(-66.8deg) scaleY(.952)}18.355%{opacity:1;transform:rotate(-33.7deg) scaleY(.45)}19.449%{opacity:1;transform:rotate(0deg) scaleY(.375)}21.09%{opacity:1;transform:rotate(45deg) scaleY(.53)}21.1%,40.61%{opacity:0;transform:rotate(-66.8deg) scaleY(.952)}40.62%{opacity:1;transform:rotate(-66.8deg) scaleY(.952)}43.355%{opacity:1;transform:rotate(-33.7deg) scaleY(.45)}44.449%{opacity:1;transform:rotate(0deg) scaleY(.375)}46.09%{opacity:1;transform:rotate(45deg) scaleY(.53)}46.1%,65.61%{opacity:0;transform:rotate(-66.8deg) scaleY(.952)}65.62%{opacity:1;transform:rotate(-66.8deg) scaleY(.952)}68.355%{opacity:1;transform:rotate(-33.7deg) scaleY(.45)}69.449%{opacity:1;transform:rotate(0deg) scaleY(.375)}71.09%{opacity:1;transform:rotate(45deg) scaleY(.53)}71.1%,87.49%{opacity:0;transform:rotate(-66.8deg) scaleY(.952)}87.5%{opacity:1;transform:rotate(-66.8deg) scaleY(.952)}90.235%{opacity:1;transform:rotate(-33.7deg) scaleY(.45)}91.329%{opacity:1;transform:rotate(0deg) scaleY(.375)}92.97%{opacity:1;transform:rotate(45deg) scaleY(.53)}92.98%,100%{opacity:0;transform:rotate(-66.8deg) scaleY(.952)}}
+.fire{opacity:0;animation:fire 16s linear infinite}
+@keyframes fire{0%,15.6%{opacity:0}15.62%,21.09%{opacity:1}21.1%,40.6%{opacity:0}40.62%,46.09%{opacity:1}46.1%,65.6%{opacity:0}65.62%,71.09%{opacity:1}71.1%,87.4%{opacity:0}87.5%,92.97%{opacity:1}92.98%,100%{opacity:0}}
+.wk{animation:wmove 16s linear infinite;animation-delay:var(--s,0s)}
+@keyframes wmove{0%{transform:translateX(900px)}71.9%{transform:translateX(-20px)}71.91%,100%{transform:translateX(900px)}}
+.pl{transform-box:fill-box;transform-origin:50% 100%;fill:#84cc16;animation:plant 16s linear infinite;animation-delay:var(--s,0s)}
+@keyframes plant{0%,34%{opacity:1;fill:#84cc16;transform:scale(1)}35%{fill:#facc15;transform:scale(1.05)}37%{fill:#b45309;transform:scale(.9,.8)}39.4%{opacity:1;fill:#44200a;transform:scale(.4,.1)}39.6%,71.8%{opacity:0;transform:scale(.4,.1)}72%,100%{opacity:1;fill:#84cc16;transform:scale(1)}}
+.bx{transform-box:fill-box;transform-origin:center;opacity:0;animation:bx 16s linear infinite;animation-delay:var(--s,0s)}
+@keyframes bx{0%,15.4%{opacity:0;transform:scale(1.7)}17.5%{opacity:1;transform:scale(1)}39.3%{opacity:1;transform:scale(1)}39.6%,100%{opacity:0;transform:scale(1)}}
+.cy{animation:cy 16s linear infinite;animation-delay:var(--s,0s)}
+@keyframes cy{0%,33.5%{opacity:1}34.2%,100%{opacity:0}}
+.rd{opacity:0;animation:rd 16s linear infinite;animation-delay:var(--s,0s)}
+@keyframes rd{0%,33.5%{opacity:0}34.2%,100%{opacity:1}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ringspin 3s linear infinite}
+@keyframes ringspin{to{transform:rotate(360deg)}}
+.spk{transform-box:fill-box;transform-origin:center;opacity:0;animation:spk 16s linear infinite;animation-delay:var(--s,0s)}
+@keyframes spk{0%,33.9%{opacity:0;transform:scale(.3)}34.5%{opacity:1;transform:scale(1)}39.4%{opacity:1;transform:scale(1.3) rotate(45deg)}39.6%,100%{opacity:0}}
+.fl{animation:fl .09s steps(1) infinite}
+@keyframes fl{0%{opacity:1}50%{opacity:.55}}
+.plus{opacity:0;animation:plus 16s linear infinite;animation-delay:var(--s,0s)}
+@keyframes plus{0%,39.4%{opacity:0;transform:translateY(0)}40%{opacity:1}50%{opacity:0;transform:translateY(-14px)}100%{opacity:0}}
 </style>
-<g clip-path="url(#clip)">
-<rect width="860" height="280" fill="#070b14"/>
 
-<rect width="860" height="50" fill="#0a101c"/>
-<path d="M0 50.5H860" stroke="#1f2937"/>
-<circle cx="22" cy="25" r="6" fill="#ff5f57"/><circle cx="42" cy="25" r="6" fill="#febc2e"/><circle cx="62" cy="25" r="6" fill="#28c840"/>
-<text x="86" y="29" font-size="12" fill="#4ade80">tanmoy-bot://autonomous-weed-interception</text>
+<g clip-path='url(#clip)'>
+<rect width='860' height='420' fill='url(#sky)'/>
 
-<g class="pp" filter="url(#glow)"><rect x="540" y="11" width="306" height="28" rx="14" fill="url(#cta)"/></g>
-<g clip-path="url(#pill)"><rect class="shine" x="520" y="6" width="26" height="38" fill="#fff" opacity=".55" transform="skewX(-20)"/></g>
-<circle cx="559" cy="25" r="7" fill="none" stroke="#04130a" stroke-width="1.6"/><ellipse cx="559" cy="25" rx="3" ry="7" fill="none" stroke="#04130a" stroke-width="1.6"/><path d="M552 25H566" stroke="#04130a" stroke-width="1.6"/>
-<text x="574" y="30" font-size="14" font-weight="700" fill="#04130a">tanmoykanoo.netlify.app</text>
-
-<g transform="translate(0 50)">
-<rect width="860" height="230" fill="url(#sky)"/>
-<g fill="#e5e7eb">
-<circle class="st" cx="60" cy="30" r="1.3"/><circle class="st" cx="160" cy="55" r="1" style="animation-delay:.8s"/><circle class="st" cx="270" cy="25" r="1.4" style="animation-delay:1.6s"/><circle class="st" cx="390" cy="60" r="1" style="animation-delay:.3s"/><circle class="st" cx="520" cy="30" r="1.3" style="animation-delay:2s"/><circle class="st" cx="610" cy="58" r="1" style="animation-delay:1.1s"/><circle class="st" cx="760" cy="34" r="1.4" style="animation-delay:2.4s"/>
+<!-- sky -->
+<g fill='#e5e7eb'>
+<circle class='st' cx='40' cy='70' r='1.2'/><circle class='st' cx='96' cy='120' r='1' style='--d:.6s'/><circle class='st' cx='150' cy='90' r='1.4' style='--d:1.2s'/><circle class='st' cx='240' cy='66' r='1' style='--d:1.8s'/><circle class='st' cx='300' cy='104' r='1.2' style='--d:.3s'/><circle class='st' cx='352' cy='74' r='1.5' style='--d:2.2s'/><circle class='st' cx='410' cy='98' r='1' style='--d:.9s'/><circle class='st' cx='470' cy='64' r='1.2' style='--d:1.5s'/><circle class='st' cx='520' cy='92' r='1' style='--d:2.6s'/><circle class='st' cx='580' cy='68' r='1.3' style='--d:.4s'/><circle class='st' cx='650' cy='84' r='1' style='--d:1.1s'/><circle class='st' cx='700' cy='70' r='1.2' style='--d:2s'/><circle class='st' cx='760' cy='98' r='1' style='--d:.2s'/><circle class='st' cx='820' cy='72' r='1.4' style='--d:1.7s'/><circle class='st' cx='60' cy='160' r='1' style='--d:1.4s'/><circle class='st' cx='130' cy='196' r='1.2' style='--d:.8s'/><circle class='st' cx='210' cy='150' r='1' style='--d:2.4s'/><circle class='st' cx='330' cy='168' r='1.2' style='--d:.1s'/><circle class='st' cx='430' cy='150' r='1' style='--d:1.9s'/><circle class='st' cx='540' cy='170' r='1.3' style='--d:.7s'/><circle class='st' cx='620' cy='150' r='1' style='--d:2.9s'/><circle class='st' cx='690' cy='190' r='1.2' style='--d:1.3s'/><circle class='st' cx='790' cy='176' r='1' style='--d:.5s'/><circle class='st' cx='845' cy='130' r='1.2' style='--d:2.1s'/>
 </g>
-<circle cx="800" cy="52" r="16" fill="#fde68a" opacity=".9"/><circle cx="806" cy="48" r="14" fill="#10192b"/>
-<g class="hl"><use href="#hills" fill="#111c2e"/><use href="#hills" x="860" fill="#111c2e"/></g>
-<path d="M0 165Q120 128 240 152T480 146T720 150T860 144V178H0Z" fill="#0e1726"/>
-<rect y="170" width="860" height="60" fill="#0b140f"/>
-<path d="M0 170.5H860" stroke="#1f3a2a"/>
-<path d="M0 188H860M0 204H860M0 220H860" stroke="#12231a" stroke-width="2"/>
-
-<g transform="translate(0 38)"><g class="dr"><g class="db">
-<path d="M-18 -2L-6 3M18 -2L6 3" stroke="#6b7280" stroke-width="2"/>
-<rect x="-10" y="-2" width="20" height="9" rx="3" fill="#1f2937" stroke="#c084fc"/>
-<circle cx="0" cy="7" r="2.5" fill="#c084fc"/>
-<ellipse class="rot" cx="-18" cy="-4" rx="9" ry="1.8" fill="#9ca3af"/><ellipse class="rot" cx="18" cy="-4" rx="9" ry="1.8" fill="#9ca3af"/>
-<text x="0" y="-12" font-size="8" text-anchor="middle" fill="#d8b4fe">UAV-NDVI</text>
-</g></g></g>
-
-<g transform="translate(250 172)"><g class="wA"><use href="#weed"/></g><g class="bA"><rect x="-20" y="-36" width="40" height="40" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="4 2"/><text x="-20" y="-40" font-size="9" fill="#67e8f9">weed 0.97</text></g></g>
-<g transform="translate(480 172)"><g class="wB"><use href="#weed"/></g><g class="bB"><rect x="-20" y="-36" width="40" height="40" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="4 2"/><text x="-20" y="-40" font-size="9" fill="#67e8f9">weed 0.94</text></g></g>
-<g transform="translate(700 172)"><g class="wC"><use href="#weed"/></g><g class="bC"><rect x="-20" y="-36" width="40" height="40" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="4 2"/><text x="-20" y="-40" font-size="9" fill="#67e8f9">weed 0.98</text></g></g>
-
-<g class="rv"><g class="bob">
-<polygon class="beam" points="92,102 108,172 152,172" fill="#22d3ee"/>
-<rect x="8" y="118" width="84" height="26" rx="5" fill="#1f2937" stroke="#22d3ee"/>
-<rect x="14" y="109" width="58" height="8" rx="2" fill="#16a34a"/>
-<path d="M30 109V118M44 109V118M58 109V118" stroke="#0d1117"/>
-<path d="M84 118V102" stroke="#6b7280" stroke-width="2"/>
-<rect x="80" y="94" width="16" height="10" rx="2" fill="#c084fc"/><circle cx="92" cy="99" r="2.5" fill="#0d1117"/>
-<path d="M16 109V96" stroke="#6b7280"/><circle class="ant" cx="16" cy="94" r="3" fill="#ef4444"/>
-<text x="14" y="135" font-size="9" font-weight="700" fill="#4ade80">tanmoy-bot</text>
-<g transform="translate(22 161)"><g class="w"><circle r="11" fill="#111827" stroke="#9ca3af"/><path d="M-11 0H11M0 -11V11" stroke="#9ca3af"/></g></g>
-<g transform="translate(44 161)"><g class="w"><circle r="11" fill="#111827" stroke="#9ca3af"/><path d="M-11 0H11M0 -11V11" stroke="#9ca3af"/></g></g>
-<g transform="translate(66 161)"><g class="w"><circle r="11" fill="#111827" stroke="#9ca3af"/><path d="M-11 0H11M0 -11V11" stroke="#9ca3af"/></g></g>
-<g transform="translate(88 161)"><g class="w"><circle r="11" fill="#111827" stroke="#9ca3af"/><path d="M-11 0H11M0 -11V11" stroke="#9ca3af"/></g></g>
-</g></g>
-
-<rect x="16" y="14" width="190" height="50" rx="8" fill="#0a101c" fill-opacity=".85" stroke="#334155"/>
-<text x="28" y="32" font-size="10" fill="#cbd5e1">WEEDS ZAPPED</text>
-<g font-size="16" font-weight="700" fill="#4ade80">
-<text class="c0" x="160" y="33">0/3</text><text class="c1" x="160" y="33">1/3</text><text class="c2" x="160" y="33">2/3</text><text class="c3" x="160" y="33">3/3</text>
+<g stroke='#e5e7eb' stroke-width='1' stroke-linecap='round' fill='none'>
+<path class='st' d='M260 124V132M256 128H264' style='--d:.5s'/><path class='st' d='M505 118V126M501 122H509' style='--d:1.6s'/><path class='st' d='M722 146V154M718 150H726' style='--d:2.3s'/>
 </g>
-<rect x="28" y="42" width="166" height="5" rx="2.5" fill="#1f2937"/>
-<rect class="prog" x="28" y="42" width="166" height="5" rx="2.5" fill="#22d3ee"/>
-<text x="28" y="59" font-size="9" fill="#94a3b8">scan ▸ detect ▸ intercept · 30+ FPS</text>
+<g class='au1'><path d='M-60 150C100 90 250 170 420 120S720 90 920 140V190C730 150 560 210 400 170S110 210 -60 190Z' fill='url(#aur)'/></g>
+<g class='au2'><path d='M-60 190C120 140 280 210 440 170S740 140 920 180V225C740 190 580 245 420 215S130 250 -60 228Z' fill='url(#aur)'/></g>
+<circle cx='600' cy='118' r='46' fill='url(#moonGlow)'/>
+<path d='M600 102A16 16 0 0 0 600 134A9 16 0 0 1 600 102Z' fill='#fde68a'/>
+<g class='sl' style='animation-duration:107s'><use href='#clouds'/><use href='#clouds' x='860'/></g>
+
+<!-- landscape -->
+<g class='sl' style='animation-duration:172s'><use href='#m1' fill='#13203a'/><use href='#m1r' stroke='#35588f' stroke-opacity='.5'/><use href='#m1' x='860' fill='#13203a'/><use href='#m1r' x='860' stroke='#35588f' stroke-opacity='.5'/></g>
+<g class='sl' style='animation-duration:72s'><use href='#m2' fill='#0f1a30'/><use href='#m2' x='860' fill='#0f1a30'/></g>
+<g class='sl' style='animation-duration:31s'><use href='#m3' fill='#0d1c22'/><use href='#m3r' stroke='#16402c' stroke-opacity='.7'/><use href='#m3' x='860' fill='#0d1c22'/><use href='#m3r' x='860' stroke='#16402c' stroke-opacity='.7'/></g>
+<rect y='300' width='860' height='22' fill='#0b1a12'/>
+<g class='s36'><rect x='0' y='292' width='940' height='26' fill='url(#tea)'/></g>
+<rect y='318' width='860' height='102' fill='url(#soil)'/>
+<g class='s80'><rect x='0' y='318' width='960' height='28' fill='url(#sA)'/></g>
+<g class='s70'><rect x='0' y='346' width='960' height='36' fill='url(#sB)'/></g>
+<g class='s140'><rect x='0' y='382' width='1100' height='38' fill='url(#sC)'/></g>
+<path d='M0 318.5H860' stroke='#2f7a44' stroke-opacity='.6'/>
+
+<!-- weeds -->
+<g transform='translate(0 318)'><g class='wk' style='--s:-2.94s'><g class='pl' style='--s:-2.94s'><use href='#plant'/></g></g></g>
+<g transform='translate(0 318)'><g class='wk' style='--s:-14.94s'><g class='pl' style='--s:-14.94s'><use href='#plant'/></g></g></g>
+<g transform='translate(0 318)'><g class='wk' style='--s:-10.94s'><g class='pl' style='--s:-10.94s'><use href='#plant'/></g></g></g>
+<g transform='translate(0 318)'><g class='wk' style='--s:-7.44s'><g class='pl' style='--s:-7.44s'><use href='#plant'/></g></g></g>
+
+<!-- ROVER -->
+<g transform='translate(230 318)'>
+<ellipse cx='85' cy='2' rx='96' ry='6' fill='#000' opacity='.5'/>
+<ellipse cx='235' cy='3' rx='90' ry='7' fill='#fef3c7' opacity='.08'/>
+<polygon points='163,-124 360,0 235,0' fill='url(#cone)'/>
+<g transform='translate(163 -124)'><g class='scan'><path d='M72 124H197' fill='none' stroke='#67e8f9' stroke-width='2' vector-effect='non-scaling-stroke'/></g></g>
+<polygon class='hb' points='160,-67 330,-38 330,0 160,-60' fill='url(#beamL)'/>
+
+<g opacity='.6'><g transform='translate(31 -14) scale(.92)'><g class='spin'><use href='#wheel'/></g></g><g transform='translate(94 -14) scale(.92)'><g class='spin'><use href='#wheel'/></g></g><g transform='translate(157 -14) scale(.92)'><g class='spin'><use href='#wheel'/></g></g></g>
+
+<g fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M22 -15L50 -34L85 -15M50 -34L60 -52M60 -52L112 -44L148 -15' stroke='#0b1220' stroke-width='7'/><path d='M22 -15L50 -34L85 -15M50 -34L60 -52M60 -52L112 -44L148 -15' stroke='#94a3b8' stroke-width='3.5'/></g>
+<g fill='#1e293b' stroke='#64748b' stroke-width='1.4'><circle cx='50' cy='-34' r='3.4'/><circle cx='60' cy='-52' r='3.4'/><circle cx='112' cy='-44' r='3.4'/></g>
+<g transform='translate(22 -15)'><g class='spin'><use href='#wheel'/></g></g><g transform='translate(85 -15)'><g class='spin'><use href='#wheel'/></g></g><g transform='translate(148 -15)'><g class='spin'><use href='#wheel'/></g></g>
+<g fill='none' stroke='#475569' stroke-width='2.5' stroke-linecap='round'><path d='M3 -15A19 19 0 0 1 41 -15'/><path d='M66 -15A19 19 0 0 1 104 -15'/><path d='M129 -15A19 19 0 0 1 167 -15'/></g>
+
+<g class='bob'>
+<!-- soil probe -->
+<g class='probe'><rect x='2' y='-62' width='11' height='8' rx='2' fill='#1e293b' stroke='#22c55e'/><circle class='blink' cx='7.5' cy='-58' r='1.3' fill='#4ade80'/><rect x='6' y='-54' width='3' height='42' fill='#94a3b8'/><polygon points='6,-12 9,-12 7.5,-4' fill='#cbd5e1'/></g>
+<!-- chassis -->
+<rect x='12' y='-88' width='146' height='38' rx='7' fill='url(#steel)' stroke='#475569'/>
+<rect x='14' y='-86' width='142' height='7' rx='3' fill='#fff' opacity='.07'/>
+<path d='M62 -86V-52M110 -86V-52' stroke='#0b1220' stroke-width='1.2'/>
+<rect x='22' y='-55' width='126' height='2' rx='1' fill='url(#acc)'/>
+<g fill='#64748b'><circle cx='20' cy='-80' r='1.4'/><circle cx='150' cy='-80' r='1.4'/><circle cx='20' cy='-56' r='1.4'/><circle cx='150' cy='-56' r='1.4'/></g>
+<g fill='#0b1220'><rect x='138' y='-80' width='12' height='3' rx='1'/><rect x='138' y='-74' width='12' height='3' rx='1'/><rect x='138' y='-68' width='12' height='3' rx='1'/></g>
+<g><circle class='led' cx='26' cy='-82' r='1.8' fill='#4ade80'/><circle class='led' cx='34' cy='-82' r='1.8' fill='#4ade80' style='--d:.25s'/><circle class='led' cx='42' cy='-82' r='1.8' fill='#fbbf24' style='--d:.5s'/><circle class='led' cx='50' cy='-82' r='1.8' fill='#22d3ee' style='--d:.75s'/><circle class='led' cx='58' cy='-82' r='1.8' fill='#a78bfa' style='--d:1s'/></g>
+<text x='24' y='-68' font-size='13' font-weight='700' fill='#4ade80' letter-spacing='.5'>tanmoy-bot</text>
+<text x='25' y='-59.5' font-size='5.5' fill='#94a3b8' letter-spacing='1'>AWIR-01 · AUTONOMOUS</text>
+<circle cx='122' cy='-69' r='9' fill='#0b1220' stroke='#4ade80' stroke-width='1.4'/><use href='#ic-leaf' x='116' y='-75' stroke='#4ade80' fill='none' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'/>
+<!-- solar deck -->
+<rect x='22' y='-94' width='104' height='6' rx='1.5' fill='#0f172a' stroke='#334155'/>
+<g stroke='#0b1220' stroke-width='1.2'><path d='M30 -92V-88M44 -92V-88M110 -92V-88M122 -92V-88'/></g>
+<polygon points='28,-94 124,-94 132,-106 36,-106' fill='url(#solar)' stroke='#3b82f6' stroke-width='1'/>
+<g stroke='#60a5fa' stroke-width='.7' opacity='.7'><path d='M44 -94L52 -106M60 -94L68 -106M76 -94L84 -106M92 -94L100 -106M108 -94L116 -106M32 -100H128'/></g>
+<g clip-path='url(#sol)'><rect class='glint' x='20' y='-110' width='12' height='20' fill='#fff' opacity='.4'/></g>
+<!-- mast + lidar + camera -->
+<rect x='138' y='-134' width='4' height='46' fill='#475569'/><rect x='132' y='-90' width='16' height='4' rx='1' fill='#334155'/>
+<ellipse class='ping' cx='140' cy='-141' rx='14' ry='3.5' fill='none' stroke='#22d3ee' stroke-width='1.2'/><ellipse class='ping' cx='140' cy='-141' rx='14' ry='3.5' fill='none' stroke='#22d3ee' stroke-width='1.2' style='--d:.9s'/>
+<rect x='130' y='-146' width='20' height='10' rx='3' fill='#1e293b' stroke='#22d3ee'/><ellipse cx='140' cy='-146' rx='10' ry='3' fill='#334155'/>
+<g class='lid'><rect x='139' y='-145' width='2' height='7' rx='1' fill='#67e8f9'/></g>
+<g transform='translate(140 -124)'><g class='gim'><path d='M0 0H6' stroke='#64748b' stroke-width='2'/><rect x='6' y='-6' width='18' height='11' rx='2' fill='#1e293b' stroke='#c084fc'/><circle cx='23' cy='-.5' r='4' fill='#0b1220' stroke='#d8b4fe'/><circle class='hb' cx='24.2' cy='-1.7' r='1.2' fill='#fff'/><circle class='blink' cx='9' cy='-3' r='1.1' fill='#ef4444'/></g></g>
+<!-- antenna -->
+<rect x='25' y='-140' width='2.5' height='52' fill='#64748b'/><circle class='blink' cx='26.2' cy='-142' r='2.8' fill='#ef4444'/>
+<g fill='none' stroke='#67e8f9' stroke-width='1.6' stroke-linecap='round'><path class='arc' d='M20.34 -147.66A8 8 0 0 1 31.66 -147.66'/><path class='arc' d='M16.1 -151.9A14 14 0 0 1 35.9 -151.9' style='--d:.25s'/><path class='arc' d='M11.86 -156.14A20 20 0 0 1 40.14 -156.14' style='--d:.5s'/></g>
+<rect x='39' y='-112' width='2' height='12' fill='#64748b'/><circle class='led' cx='40' cy='-113' r='1.6' fill='#fbbf24'/>
+<!-- headlight + bumper -->
+<rect x='157' y='-60' width='6' height='14' rx='2' fill='#334155'/><rect x='156' y='-72' width='6' height='9' rx='2' fill='#fef9c3'/>
+<!-- arm -->
+<g fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M150 -46L170 -54L186 -44' stroke='#0b1220' stroke-width='7'/><path d='M150 -46L170 -54L186 -44' stroke='#94a3b8' stroke-width='4'/></g>
+<g fill='#1e293b' stroke='#64748b' stroke-width='1.4'><circle cx='150' cy='-46' r='5.5'/><circle cx='170' cy='-54' r='4'/></g>
+<g transform='translate(186 -44)'><circle r='4.5' fill='#0f172a' stroke='#f43f5e' stroke-width='1.5'/><rect x='-3' y='2' width='6' height='7' rx='1.5' fill='#0f172a' stroke='#f43f5e'/><circle class='fire' cy='9' r='3' fill='#fb7185' filter='url(#glow)'/><circle cy='9' r='1.4' fill='#fecdd3'/></g>
 </g>
+
+<!-- laser -->
+<g transform='translate(186 -35)'><g class='laser'><line x1='0' y1='0' x2='0' y2='56' stroke='#fb7185' stroke-width='7' stroke-linecap='round' opacity='.5' vector-effect='non-scaling-stroke' filter='url(#glow)'/><line x1='0' y1='0' x2='0' y2='56' stroke='#fff' stroke-width='1.8' stroke-linecap='round' vector-effect='non-scaling-stroke'/></g></g>
 </g>
-<rect x=".5" y=".5" width="859" height="279" rx="14" fill="none" stroke="#1f2937"/>
+
+<!-- detection overlays -->
+<g transform='translate(0 318)'><g class='wk' style='--s:-2.94s'><g class='bx' style='--s:-2.94s'><g class='cy' style='--s:-2.94s'><use href='#boxc'/><circle class='ring' cx='0' cy='-20' r='11' fill='none' stroke='#22d3ee' stroke-width='1.2' stroke-dasharray='3 3'/><rect x='-25' y='-61' width='64' height='12' rx='3' fill='#22d3ee'/><text x='-20' y='-52' font-size='8' font-weight='700' fill='#031318'>WEED 0.97</text></g><g class='rd' style='--s:-2.94s'><use href='#boxr'/><rect x='-25' y='-61' width='64' height='12' rx='3' fill='#fb7185'/><text x='-20' y='-52' font-size='8' font-weight='700' fill='#2a0309'>LOCK ▸ FIRE</text></g></g><g transform='translate(0 -18)'><g class='spk' style='--s:-2.94s'><g class='fl'><use href='#rays'/></g></g></g><text class='plus' x='-8' y='-30' font-size='12' font-weight='700' fill='#4ade80' style='--s:-2.94s'>+1</text></g></g>
+<g transform='translate(0 318)'><g class='wk' style='--s:-14.94s'><g class='bx' style='--s:-14.94s'><g class='cy' style='--s:-14.94s'><use href='#boxc'/><circle class='ring' cx='0' cy='-20' r='11' fill='none' stroke='#22d3ee' stroke-width='1.2' stroke-dasharray='3 3'/><rect x='-25' y='-61' width='64' height='12' rx='3' fill='#22d3ee'/><text x='-20' y='-52' font-size='8' font-weight='700' fill='#031318'>WEED 0.94</text></g><g class='rd' style='--s:-14.94s'><use href='#boxr'/><rect x='-25' y='-61' width='64' height='12' rx='3' fill='#fb7185'/><text x='-20' y='-52' font-size='8' font-weight='700' fill='#2a0309'>LOCK ▸ FIRE</text></g></g><g transform='translate(0 -18)'><g class='spk' style='--s:-14.94s'><g class='fl'><use href='#rays'/></g></g></g><text class='plus' x='-8' y='-30' font-size='12' font-weight='700' fill='#4ade80' style='--s:-14.94s'>+1</text></g></g>
+<g transform='translate(0 318)'><g class='wk' style='--s:-10.94s'><g class='bx' style='--s:-10.94s'><g class='cy' style='--s:-10.94s'><use href='#boxc'/><circle class='ring' cx='0' cy='-20' r='11' fill='none' stroke='#22d3ee' stroke-width='1.2' stroke-dasharray='3 3'/><rect x='-25' y='-61' width='64' height='12' rx='3' fill='#22d3ee'/><text x='-20' y='-52' font-size='8' font-weight='700' fill='#031318'>WEED 0.98</text></g><g class='rd' style='--s:-10.94s'><use href='#boxr'/><rect x='-25' y='-61' width='64' height='12' rx='3' fill='#fb7185'/><text x='-20' y='-52' font-size='8' font-weight='700' fill='#2a0309'>LOCK ▸ FIRE</text></g></g><g transform='translate(0 -18)'><g class='spk' style='--s:-10.94s'><g class='fl'><use href='#rays'/></g></g></g><text class='plus' x='-8' y='-30' font-size='12' font-weight='700' fill='#4ade80' style='--s:-10.94s'>+1</text></g></g>
+<g transform='translate(0 318)'><g class='wk' style='--s:-7.44s'><g class='bx' style='--s:-7.44s'><g class='cy' style='--s:-7.44s'><use href='#boxc'/><circle class='ring' cx='0' cy='-20' r='11' fill='none' stroke='#22d3ee' stroke-width='1.2' stroke-dasharray='3 3'/><rect x='-25' y='-61' width='64' height='12' rx='3' fill='#22d3ee'/><text x='-20' y='-52' font-size='8' font-weight='700' fill='#031318'>WEED 0.96</text></g><g class='rd' style='--s:-7.44s'><use href='#boxr'/><rect x='-25' y='-61' width='64' height='12' rx='3' fill='#fb7185'/><text x='-20' y='-52' font-size='8' font-weight='700' fill='#2a0309'>LOCK ▸ FIRE</text></g></g><g transform='translate(0 -18)'><g class='spk' style='--s:-7.44s'><g class='fl'><use href='#rays'/></g></g></g><text class='plus' x='-8' y='-30' font-size='12' font-weight='700' fill='#4ade80' style='--s:-7.44s'>+1</text></g></g>
+
+<!-- HUD: mission panel -->
+<rect x='16' y='60' width='206' height='120' rx='10' fill='#0a101c' fill-opacity='.84' stroke='#27364d'/>
+<use href='#ic-target' x='28' y='67' stroke='#4ade80' fill='none' stroke-width='1.3' stroke-linecap='round'/>
+<text x='46' y='77' font-size='9' fill='#cbd5e1' letter-spacing='1'>MISSION · AUTONOMOUS</text>
+<circle class='pp' cx='208' cy='73' r='3' fill='#4ade80'/>
+<use href='#ic-leaf' x='28' y='88' stroke='#a3e635' fill='none' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='46' y='97' font-size='9' fill='#94a3b8' letter-spacing='.5'>WEEDS NEUTRALISED</text>
+<g font-size='26' font-weight='700' fill='#4ade80'><text class='cn c0' x='28' y='125'>0/4</text><text class='cn c1' x='28' y='125'>1/4</text><text class='cn c2' x='28' y='125'>2/4</text><text class='cn c3' x='28' y='125'>3/4</text><text class='cn c4' x='28' y='125'>4/4</text></g>
+<rect x='28' y='134' width='182' height='5' rx='2.5' fill='#1f2937'/><rect class='prog' x='28' y='134' width='182' height='5' rx='2.5' fill='url(#acc)'/>
+<use href='#ic-bat' x='28' y='147' stroke='#4ade80' fill='#4ade80' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'/><text x='44' y='156' font-size='8' fill='#e2e8f0'>87%</text>
+<use href='#ic-wifi' x='74' y='147' stroke='#67e8f9' fill='none' stroke-width='1.2' stroke-linecap='round'/><text x='90' y='156' font-size='8' fill='#e2e8f0'>LoRa</text>
+<use href='#ic-pin' x='118' y='147' stroke='#fbbf24' fill='none' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'/><text x='134' y='156' font-size='8' fill='#e2e8f0'>FIX</text>
+<use href='#ic-speed' x='164' y='147' stroke='#c084fc' fill='none' stroke-width='1.2' stroke-linecap='round'/><text x='180' y='156' font-size='8' fill='#e2e8f0'>0.8 m/s</text>
+<text x='28' y='173' font-size='8' fill='#94a3b8'>scan ▸ detect ▸ intercept · 30+ FPS</text>
+
+<!-- HUD: lidar radar -->
+<rect x='738' y='60' width='106' height='120' rx='10' fill='#0a101c' fill-opacity='.84' stroke='#27364d'/>
+<text x='750' y='76' font-size='9' fill='#cbd5e1' letter-spacing='1'>LiDAR 360°</text>
+<g fill='none' stroke='#1f4a35' stroke-width='1'><circle cx='791' cy='124' r='13'/><circle cx='791' cy='124' r='26'/><circle cx='791' cy='124' r='38'/><path d='M753 124H829M791 86V162'/></g>
+<g><path d='M791 124L791 86A38 38 0 0 1 815.4 94.9Z' fill='#22c55e' opacity='.22'/><line x1='791' y1='124' x2='791' y2='86' stroke='#4ade80' stroke-width='1.6'/><animateTransform attributeName='transform' type='rotate' from='0 791 124' to='360 791 124' dur='4s' repeatCount='indefinite'/></g>
+<circle class='blip' cx='811' cy='108' r='2.6' fill='#fb7185'/><circle class='blip' cx='772' cy='138' r='2.6' fill='#22d3ee' style='--d:1.1s'/><circle class='blip' cx='803' cy='142' r='2.6' fill='#fbbf24' style='--d:2s'/>
+<text x='750' y='174' font-size='8' fill='#94a3b8'>range 12 m</text>
+
+<!-- top bar -->
+<rect width='860' height='50' fill='#0a101c'/><path d='M0 50.5H860' stroke='#1f2937'/>
+<circle cx='22' cy='25' r='6' fill='#ff5f57'/><circle cx='42' cy='25' r='6' fill='#febc2e'/><circle cx='62' cy='25' r='6' fill='#28c840'/>
+<text x='86' y='29' font-size='12' fill='#4ade80'>tanmoy-bot://autonomous-weed-interception</text>
+<circle class='pp' cx='418' cy='25' r='4' fill='#ef4444'/><text x='428' y='29' font-size='10' font-weight='700' fill='#fca5a5' letter-spacing='1'>LIVE</text>
+<use href='#ic-wifi' x='470' y='19' stroke='#67e8f9' fill='none' stroke-width='1.2' stroke-linecap='round'/><use href='#ic-pin' x='492' y='19' stroke='#fbbf24' fill='none' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'/><use href='#ic-bat' x='514' y='19' stroke='#4ade80' fill='#4ade80' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'/>
+<g class='pp' filter='url(#glow)'><rect x='540' y='11' width='306' height='28' rx='14' fill='url(#cta)'/></g>
+<g clip-path='url(#pill)'><rect class='shine' x='520' y='6' width='26' height='38' fill='#fff' opacity='.55'/></g>
+<circle cx='559' cy='25' r='7' fill='none' stroke='#04130a' stroke-width='1.6'/><ellipse cx='559' cy='25' rx='3' ry='7' fill='none' stroke='#04130a' stroke-width='1.6'/><path d='M552 25H566' stroke='#04130a' stroke-width='1.6'/>
+<text x='574' y='30' font-size='14' font-weight='700' fill='#04130a'>tanmoykanoo.netlify.app</text>
+
+<rect width='860' height='420' fill='url(#vig)'/>
+</g>
+<rect x='.5' y='.5' width='859' height='419' rx='14' fill='none' stroke='#1f2937'/>
 </svg>
